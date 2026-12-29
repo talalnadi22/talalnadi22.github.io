@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.talalnadi22.twa",
+        "sha256_cert_fingerprints": ["C0:50:01:A9:7C:12:AD:D2:D4:90:9E:7D:26:46:CC:74:A5:FF:34:09:BC:C2:51:84:16:5D:1C:70:FE:14:89:90"]
+      }
+    }]
